@@ -44,3 +44,8 @@ To bypass this legacy bottleneck, this architecture leverages **Tailscale** as a
 - [ ] **Tailscale Validation** — Verify the test instance successfully authenticates to the control plane and establishes a direct tunnel to the local NVRs.
 - [ ] **The Cutover** — Finalize state replication, shut down the on-premise source server, and promote the AWS instance to production.
 - [ ] **FinOps Teardown** — Terminate all AWS resources post-validation to enforce a strict **Zero-Cost / PoC** cloud lifecycle.
+
+<img width="1209" height="664" alt="Screenshot 2026-06-09 at 00 24 14" src="https://github.com/user-attachments/assets/94e4eb09-766e-491a-9bb6-4a03de0822bf" />
+<img width="3020" height="1626" alt="image" src="https://github.com/user-attachments/assets/757d1955-e247-4052-800f-6d695b373732" />
+<img width="2542" height="486" alt="image" src="https://github.com/user-attachments/assets/f9631e5e-0402-4c38-befe-4d433ba146fb" />
+<img width="1367" height="868" alt="Screenshot 2026-06-09 at 00 51 10" src="https://github.com/user-attachments/assets/e65ca442-d6b8-459c-8c9f-17c779dbc180" />
